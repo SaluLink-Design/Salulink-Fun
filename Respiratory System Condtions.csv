@@ -1,0 +1,17 @@
+CHRONIC CONDITIONS,ICD10 Code,ICD10 Description
+Asthma,J45.0,Predominantly allergic asthma
+Asthma,J45.1,Nonallergic asthma
+Asthma,J45.8,Mixed asthma
+Asthma,J45.9,"Asthma, unspecified"
+Asthma,J46,Status asthmaticus
+Bronchiectasis,J47,Bronchiectasis
+Bronchiectasis,Q33.4,Congenital bronchiectasis
+Chronic Obstructive Pulmonary Disease,J43.0,MacLeod's syndrome
+Chronic Obstructive Pulmonary Disease,J43.1,Panlobular emphysema
+Chronic Obstructive Pulmonary Disease,J43.2,Centrilobular emphysema
+Chronic Obstructive Pulmonary Disease,J43.8,Other emphysema
+Chronic Obstructive Pulmonary Disease,J43.9,"Emphysema, unspecified"
+Chronic Obstructive Pulmonary Disease,J44.0,Chronic obstructive pulmonary disease with acute lower respiratory infection
+Chronic Obstructive Pulmonary Disease,J44.1,"Chronic obstructive pulmonary disease with acute exacerbation, unspecified"
+Chronic Obstructive Pulmonary Disease,J44.8,Other specified chronic obstructive pulmonary disease
+Chronic Obstructive Pulmonary Disease,J44.9,"Chronic obstructive pulmonary disease, unspecified"

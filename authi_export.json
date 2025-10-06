@@ -1,0 +1,190 @@
+{
+  "conditions": {
+    "Asthma": {
+      "name": "Asthma",
+      "icd_codes": [
+        "J45.0",
+        "J45.1",
+        "J45.8",
+        "J45.9",
+        "J46"
+      ],
+      "descriptions": [
+        "Predominantly allergic asthma",
+        "Nonallergic asthma",
+        "Mixed asthma",
+        "Asthma, unspecified",
+        "Status asthmaticus"
+      ],
+      "diagnostic_basket": {
+        "procedures": [
+          {
+            "description": "Flow volume test",
+            "code": "1188 or 1186",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Peak flow",
+            "code": "1192",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      },
+      "ongoing_management_basket": {
+        "procedures": [
+          {
+            "description": "Flow volume test",
+            "code": "1188 or 1186",
+            "coverage_count": 2,
+            "specialist_coverage": 2
+          },
+          {
+            "description": "Peak flow",
+            "code": "1192",
+            "coverage_count": 3,
+            "specialist_coverage": null
+          }
+        ]
+      }
+    },
+    "Bronchiectasis": {
+      "name": "Bronchiectasis",
+      "icd_codes": [
+        "J47",
+        "Q33.4"
+      ],
+      "descriptions": [
+        "Bronchiectasis",
+        "Congenital bronchiectasis"
+      ],
+      "diagnostic_basket": {
+        "procedures": [
+          {
+            "description": "Sputum MC&S – sputum analysis for infection",
+            "code": "3867 & 3881 & 3885 & 3887 & 3895 & 3923 & 3924",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Flow volume test",
+            "code": "1188 or 1186",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Peak flow",
+            "code": "1192",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "X-ray of the chest two views, PA and lateral",
+            "code": "30110",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      },
+      "ongoing_management_basket": {
+        "procedures": [
+          {
+            "description": "Sputum MC&S – sputum analysis for infection",
+            "code": "3867 & 3881 & 3885 & 3887 & 3895 & 3923 & 3924",
+            "coverage_count": 4,
+            "specialist_coverage": 1
+          },
+          {
+            "description": "Flow volume test",
+            "code": "1186",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Peak flow",
+            "code": "1192",
+            "coverage_count": 2,
+            "specialist_coverage": null
+          }
+        ]
+      }
+    },
+    "Chronic Obstructive Pulmonary Disease": {
+      "name": "Chronic Obstructive Pulmonary Disease",
+      "icd_codes": [
+        "J43.0",
+        "J43.1",
+        "J43.2",
+        "J43.8",
+        "J43.9",
+        "J44.0",
+        "J44.1",
+        "J44.8",
+        "J44.9"
+      ],
+      "descriptions": [
+        "MacLeod's syndrome",
+        "Panlobular emphysema",
+        "Centrilobular emphysema",
+        "Other emphysema",
+        "Emphysema, unspecified",
+        "Chronic obstructive pulmonary disease with acute lower respiratory infection",
+        "Chronic obstructive pulmonary disease with acute exacerbation, unspecified",
+        "Other specified chronic obstructive pulmonary disease",
+        "Chronic obstructive pulmonary disease, unspecified"
+      ],
+      "diagnostic_basket": {
+        "procedures": [
+          {
+            "description": "X-ray of the chest two views, PA and lateral",
+            "code": "30110",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Flow volume test",
+            "code": "1188 or 1186",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Alpha-1-antitrypsin",
+            "code": "4005",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          }
+        ]
+      },
+      "ongoing_management_basket": {
+        "procedures": [
+          {
+            "description": "Peak flow",
+            "code": "1192",
+            "coverage_count": 2,
+            "specialist_coverage": 1
+          },
+          {
+            "description": "Flow volume test",
+            "code": "1186",
+            "coverage_count": 1,
+            "specialist_coverage": null
+          },
+          {
+            "description": "Drug level in biological fluid",
+            "code": "4081 or 4370 or 4493",
+            "coverage_count": 2,
+            "specialist_coverage": null
+          }
+        ]
+      }
+    }
+  },
+  "metadata": {
+    "total_conditions": 3,
+    "source_files": {
+      "conditions": "Respiratory System Condtions.csv",
+      "treatments": "Respiratory System Treatment.csv .csv"
+    }
+  }
+}

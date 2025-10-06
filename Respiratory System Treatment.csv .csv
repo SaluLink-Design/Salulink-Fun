@@ -1,0 +1,29 @@
+CONDITION,DIAGNOSTIC BASKET,DIAGNOSTIC BASKET,DIAGNOSTIC BASKET,ONGOING MANAGEMENT BASKET,ONGOING MANAGEMENT BASKET,ONGOING MANAGEMENT BASKET,ONGOING MANAGEMENT BASKET
+CONDITION,PROCEDURE OR TEST DESCRIPTION,PROCEDURE OR TEST CODE,NUMBER OF PROCEDURES OR TESTS WE COVER,PROCEDURE OR TEST DESCRIPTION,PROCEDURE OR TEST CODE,NUMBER OF PROCEDURES OR TESTS WE COVER,NUMBER OF SPECIALISTS WE COVER EACH YEAR
+Asthma,Flow volume test,"1188 or
+1186",1,Flow volume test,"1188 or
+1186",2,2
+Asthma,Peak flow,1192,1,Peak flow,1192,3,
+Bronchiectasis,Sputum MC&S – sputum analysis for infection,"3867 &
+3881 &
+3885 &
+3887 &
+3895 &
+3923 &
+3924",1,Sputum MC&S – sputum analysis for infection,"3867 &
+3881 &
+3885 &
+3887 &
+3895 &
+3923 &
+3924",4,1
+Bronchiectasis,Flow volume test,"1188 or
+1186",1,Flow volume test,1186,1,
+Bronchiectasis,Peak flow,1192,1,Peak flow,1192,2,
+Bronchiectasis,"X-ray of the chest two views, PA and lateral",30110,1,,,,
+Chronic obstructive pulmonary disease (COPD),"X-ray of the chest two views, PA and lateral",30110,1,Peak flow,1192,2,1
+Chronic obstructive pulmonary disease (COPD),Flow volume test,"1188 or
+1186",1,Flow volume test,1186,1,
+Chronic obstructive pulmonary disease (COPD),Alpha-1-antitrypsin,4005,1,Drug level in biological fluid,"4081 or
+4370 or
+4493",2,
